@@ -43,7 +43,11 @@ export default function ResearchPage() {
                 {preprints.map(([title, authors, href, id], index) => (
                   <li key={title}>
                     <span className="paper-number">{String(index + 1).padStart(2, '0')}</span>
-                    <div><h4><ExternalLink href={href}>{title}</ExternalLink></h4>{authors && <p className="paper-authors">{authors}</p>}<ExternalLink className="paper-link" href={href}>arXiv:{id} ↗</ExternalLink></div>
+                    <div>
+                      <h4>{href ? <ExternalLink href={href}>{title}</ExternalLink> : title}</h4>
+                      {authors && <p className="paper-authors">{authors}</p>}
+                      {href && id && <ExternalLink className="paper-link" href={href}>arXiv:{id} ↗</ExternalLink>}
+                    </div>
                   </li>
                 ))}
               </ol>
