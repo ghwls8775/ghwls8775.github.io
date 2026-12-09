@@ -74,14 +74,14 @@ export const publicTalks = [
 ] as const;
 
 export const collaborators = [
-  ['Yandong Bai', 'https://math.fzu.edu.cn/info/1044/10468.htm'],
+  ['Yandong Bai', 'https://teacher.nwpu.edu.cn/baiyandong.html'],
   ['Ilkyoo Choi', 'https://sites.google.com/view/ilkyoochoi'],
   ['Myungho Choi', 'https://www.researchgate.net/profile/Choi-Myungho'],
-  ['Shinya Fujita', 'https://researcher.yokohama-cu.ac.jp/html/100000996_en.html'],
+  ['Shinya Fujita', 'https://www2u.biglobe.ne.jp/~sfujita/newmath.htm'],
   ['Masaki Kashima', 'https://sites.google.com/view/masaki-kashima-webpage/home'],
   ['Ringi Kim', 'https://sites.google.com/view/ringikim/home'],
   ['Suh-Ryung Kim', 'https://mathed.snu.ac.kr/snu__professor/%EA%B9%80%EC%84%9C%EB%A0%B9/'],
-  ['Binlong Li', 'https://math.nwpu.edu.cn/info/1502/16247.htm'],
+  ['Binlong Li', 'https://teacher.nwpu.edu.cn/libinlong.html'],
   ['Shun-ichi Maezawa', 'https://smaezawa.org/'],
   ['Boram Park', 'https://borampark.com/'],
   ['Homoon Ryu', 'https://hmryu.com/'],
