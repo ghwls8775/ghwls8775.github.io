@@ -20,6 +20,7 @@ export const focusAreas = [
 ];
 
 export const preprints = [
+  ['Removable matchings in cubic graphs', 'with Shinya Fujita', '', ''],
   ['Minimum degree thresholds for even cycle residues', 'with Masaki Kashima, Shun-ichi Maezawa, Boram Park', 'https://arxiv.org/abs/2611.22346', '2611.22346'],
   ['On strong odd colorings of sparse graphs', 'with Ilkyoo Choi', 'https://arxiv.org/abs/2610.34874', '2610.34874'],
   ['Connectivity keeping paths in digraphs', 'with Boram Park, Homoon Ryu', 'https://arxiv.org/abs/2608.25240', '2608.25240'],
