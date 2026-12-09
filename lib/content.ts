@@ -83,7 +83,7 @@ export const collaborators = [
   ['Suh-Ryung Kim', 'https://www.researchgate.net/profile/Suh-Ryung-Kim'],
   ['Binlong Li', 'https://math.nwpu.edu.cn/info/1502/16247.htm'],
   ['Shun-ichi Maezawa', 'https://smaezawa.org/'],
-  ['Boram Park', 'https://sites.google.com/view/borampark/'],
+  ['Boram Park', 'https://borampark.com/'],
   ['Homoon Ryu', 'https://hmryu.com/'],
 ] as const;
 
