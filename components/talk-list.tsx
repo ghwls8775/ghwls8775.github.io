@@ -1,4 +1,5 @@
 import { ExternalLink } from './external-link';
+import { LocationText } from './location-text';
 
 type Talk = {
   readonly type: string;
@@ -7,7 +8,6 @@ type Talk = {
   readonly eventUrl: string;
   readonly date: string;
   readonly place: string;
-  readonly placeBreakBeforeCity?: boolean;
   readonly title: string;
   readonly deck: string;
 };
@@ -23,14 +23,7 @@ export function TalkList({ items, showType = true }: { items: readonly Talk[]; s
           <div className="talk-meta">
             {showType && <span>{talk.type}</span>}
             <time>{talk.date}</time>
-            <small>
-              {talk.placeBreakBeforeCity ? (
-                <>
-                  {talk.place.split(', ')[0]},<br />
-                  {talk.place.split(', ').slice(1).join(', ')}
-                </>
-              ) : talk.place}
-            </small>
+            <small><LocationText text={talk.place} /></small>
           </div>
           <div className="talk-main">
             <h3>{talk.eventUrl ? <ExternalLink href={talk.eventUrl}>{talk.event}</ExternalLink> : talk.event}</h3>

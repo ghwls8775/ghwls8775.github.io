@@ -1,3 +1,4 @@
+import { LocationText } from '@/components/location-text';
 import { ExternalLink } from '@/components/external-link';
 import { PageIntro } from '@/components/page-intro';
 import { SiteFooter } from '@/components/site-footer';
@@ -64,7 +65,7 @@ export default function TalksPage() {
             <div className="talk-list">
               {publicTalks.map(([type, event, date, place, title, links]) => (
                 <article className="talk-row" key={title}>
-                  <div className="talk-meta"><span>{type}</span><time>{date}</time><small>{place}</small></div>
+                  <div className="talk-meta"><span>{type}</span><time>{date}</time><small><LocationText text={place} /></small></div>
                   <div className="talk-main"><h3>{event}</h3><p>{title}</p></div>
                   <div className="talk-link">{links.map(([label, href]) => <ExternalLink key={href} href={href}>{label} ↗</ExternalLink>)}</div>
                 </article>

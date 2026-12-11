@@ -1,3 +1,4 @@
+import { LocationText } from '@/components/location-text';
 import { ExternalLink } from '@/components/external-link';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
@@ -12,7 +13,7 @@ function NewsPost({ item, featured = false }: { item: (typeof newsItems)[number]
       <div className="post-meta"><time dateTime={item.dateTime}>{item.date}</time><span>{item.label}</span></div>
       <div className="post-copy">
         <h2 className="post-title"><ExternalLink href={item.href}>{item.title}</ExternalLink></h2>
-        <p className="post-summary">{item.text}</p>
+        <p className="post-summary"><LocationText text={item.text} /></p>
       </div>
       {item.image && (
         <figure className={`post-media post-media--${item.image.kind ?? 'poster'}`}>
@@ -21,7 +22,7 @@ function NewsPost({ item, featured = false }: { item: (typeof newsItems)[number]
           </ExternalLink>
           {(item.image.caption || item.image.sourceUrl) && (
             <figcaption>
-              {item.image.caption && <span>{item.image.caption}</span>}
+              {item.image.caption && <span><LocationText text={item.image.caption} /></span>}
               {item.image.sourceUrl && <ExternalLink href={item.image.sourceUrl}>Source: {item.image.credit} ↗</ExternalLink>}
             </figcaption>
           )}
