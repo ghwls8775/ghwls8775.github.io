@@ -20,7 +20,7 @@ export const focusAreas = [
 ];
 
 export const preprints = [
-  ['Removable matchings in cubic graphs', 'with Shinya Fujita', '', ''],
+  ['Removable matchings in cubic graphs', 'with Shinya Fujita', 'https://arxiv.org/abs/2612.16664', '2612.16664'],
   ['Minimum degree thresholds for even cycle residues', 'with Masaki Kashima, Shun-ichi Maezawa, Boram Park', 'https://arxiv.org/abs/2611.22346', '2611.22346'],
   ['On strong odd colorings of sparse graphs', 'with Ilkyoo Choi', 'https://arxiv.org/abs/2610.34874', '2610.34874'],
   ['Connectivity keeping paths in digraphs', 'with Boram Park, Homoon Ryu', 'https://arxiv.org/abs/2608.25240', '2608.25240'],
@@ -108,6 +108,7 @@ type NewsItem = {
 };
 
 export const newsItems: readonly NewsItem[] = [
+  { date: 'December 11, 2026', dateTime: '2026-12-11', label: 'Submitted', title: 'Removable matchings in cubic graphs', href: 'https://arxiv.org/abs/2612.16664', text: 'In joint work with Shinya Fujita, we prove sharp bounds for the size of a matching that can be deleted from a cubic graph while preserving connectivity or 2-connectivity and avoiding a prescribed edge.', image: {"kind":"paper","src":"/news/arxiv-2612.16664v1-header.png","alt":"Title and authors from Removable matchings in cubic graphs, arXiv:2612.16664v1","width":1200,"height":400,"href":"https://arxiv.org/pdf/2612.16664v1","caption":"arXiv:2612.16664v1 · Title and authors"} },
   { date: 'November 2026', dateTime: '2026-11', label: 'Submitted', title: 'Minimum degree thresholds for even cycle residues', href: 'https://arxiv.org/abs/2611.22346', text: 'In joint work with Masaki Kashima, Shun-ichi Maezawa, and Boram Park, we determine the sharp minimum degree threshold for cycles whose length is divisible by an even integer at least four.', image: {"kind":"paper","src":"/news/arxiv-2611.22346v1-header.png","alt":"Title and authors from Minimum degree thresholds for even cycle residues, arXiv:2611.22346v1","width":1200,"height":400,"href":"https://arxiv.org/pdf/2611.22346v1","caption":"arXiv:2611.22346v1 · Title and authors"} },
   { date: 'October 21, 2026', label: 'Talk', title: 'Minimum degree conditions for removable matchings in k-connected graphs', href: 'https://drive.google.com/file/d/1qiTYhaUKZAwnybgBVrmcKAZSnQugPpl1/view', text: 'I gave a contributed talk at the 2026 Combinatorics Workshop at Konjiam Resort in Gwangju-si, Korea.', image: {"kind": "photo", "src": "/news/combinatorics-workshop-2026-group.jpg", "alt": "Participants at the 2026 Combinatorics Workshop in Gonjiam, Korea", "width": 2000, "height": 930, "href": "https://cw2026.combinatorics.kr/assets/cw2026.jpeg", "caption": "Participants of the 2026 Combinatorics Workshop.", "credit": "2026 Combinatorics Workshop / IBS DIMAG", "sourceUrl": "https://cw2026.combinatorics.kr/en/"} },
   { date: 'October 6, 2026', label: 'Talk', title: 'A sharp extension of Halin’s removable-edge theorem to matchings', href: 'https://drive.google.com/file/d/1OIUqI1T81gXDRJycYkziqGsTpxbUd1IO/view', text: 'I gave an invited talk at the Combinatorics Seminar at Hanyang University in Seoul.' },
